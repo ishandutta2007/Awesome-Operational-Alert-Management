@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Operational-Alert-Management?style=flat-square&color=yellow&logo=github" alt="GitHub Stars" />
+  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Operational-Alert-Management?style=flat-square&color=yellow&logo=github" alt="GitHub_Stars" />
   <img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Operational-Alert-Management?style=flat-square&color=blue&logo=github" alt="GitHub Forks" />
   <img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Operational-Alert-Management?style=flat-square&color=red&logo=github" alt="GitHub Issues" />
   <img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Operational-Alert-Management?style=flat-square&color=green&logo=opensourceinitiative" alt="License" />
@@ -66,7 +66,7 @@ The **incident response and alert management market** is estimated at **$8–12B
 
 ## Open-Source GitHub Projects 🌟
 
-| Stars | Project | License | Description |
+| GitHub_Stars | Project | License | Description |
 |-------|---------|---------|-------------|
 | [![Apache HertzBeat Stars](https://img.shields.io/github/stars/apache/hertzbeat?style=social&color=white)](https://github.com/apache/hertzbeat/stargazers) | **[Apache HertzBeat](https://github.com/apache/hertzbeat)** (5.2k ⭐) | Apache-2.0 | **AI-powered real-time observability system** integrating collection, analysis, alerting, and notification in one platform. **Alerting**: integrates internal alerts with external sources; flexible real-time and periodic threshold rules; grouping convergence, silence, suppression. **Notification channels**: Discord, Slack, Telegram, DingTalk, FeiShu, SMS, Webhook, ServerChan. **Monitoring**: agentless, Prometheus-compatible; supports HTTP, JMX, SSH, SNMP, JDBC, Prometheus protocols—configure any metrics via YAML template online. **High performance**: horizontal expansion of multi-collector clusters; multi-isolated network monitoring; cloud-edge collaboration. **Status pages**: powerful status page building capabilities. **Helm chart** available for Kubernetes deployment. **Best for**: teams wanting a unified monitoring + alerting + notification platform with agentless collection and broad protocol support. |
 | [![Skylogs Stars](https://img.shields.io/github/stars/skylogsio/skylogs?style=social&color=white)](https://github.com/skylogsio/skylogs/stargazers) | **[Skylogs](https://github.com/skylogsio/skylogs)** (2.5k ⭐) | MIT | **Open-source incident response platform** explicitly positioned as a self-hosted alternative to incident.io, PagerDuty, and Opsgenie. **Alert management**: ingests alerts from Prometheus, Grafana, Zabbix, Datadog, Splunk, ELK, and any webhook source; correlation and deduplication; routing by severity, source, and tags; suppression and maintenance windows. **On-call & escalation**: rotations, schedules, shift swaps, handoffs; automated escalation chains with configurable timeouts; multi-channel notifications (phone, SMS, email, Slack, Teams, Telegram); endpoint verification so critical pages don't go to dead channels. **Incident response**: structured incidents with clear ownership; exportable RCA reports and postmortems; MTTA/MTTR/SLA tracking. **Resilience architecture**: **multi-zone mode** with Sentinel heartbeats so alert data stays local to each zone and the zone closest to the failing system keeps paging even when cut off; **HA mode** with Raft consensus for automatic leader election within a zone. **Best for**: teams wanting a self-hosted PagerDuty alternative with genuine resilience architecture and no feature-gated core. |
@@ -82,8 +82,8 @@ The **incident response and alert management market** is estimated at **$8–12B
 | [![Healthchecks.io Stars](https://img.shields.io/github/stars/healthchecks/healthchecks?style=social&color=white)](https://github.com/healthchecks/healthchecks/stargazers) | **[Healthchecks.io](https://github.com/healthchecks/healthchecks)** (8.1k ⭐) | BSD-3-Clause | **Cron job monitoring and alerting** — track heartbeat pings from your scheduled tasks, get alerted when they don't arrive on time. Supports 20+ notification methods (email, Slack, Discord, PagerDuty, Opsgenie, webhooks, Matrix, etc.). **Best for**: teams needing reliable "dead man's switch" monitoring for batch jobs, backups, and scheduled tasks. |
 | [![SIGNL4 Stars](https://img.shields.io/github/stars/signl4/signl4?style=social&color=white)](https://github.com/signl4/signl4/stargazers) | **[SIGNL4](https://github.com/signl4/signl4)** (100 ⭐) | Proprietary (free tier) | **Mobile-first alerting and on-call** — persistent push notifications, SMS, voice calls; duty scheduling, escalation chains, team collaboration. **Free tier**: up to 10 alerts/month, 1 team. **Best for**: small teams needing simple mobile alerting without complex infrastructure. |
 
-> **Sorting**: Table is sorted by **GitHub Stars (descending)** — most popular projects first.  
-> **Badge**: Each project name includes a `style=social&color=white` star badge linking directly to its stargazers page.
+> **Sorting**: Table is sorted by **GitHub_Stars (descending)** — most popular projects first.  
+> **Badge**: Each project name includes a `style=social&color=white` Stars_Badge linking directly to its stargazers page.
 
 ---
 
